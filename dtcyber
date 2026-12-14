@@ -1,7 +1,7 @@
 #!/bin/bash
 # This scripts launches the DtCyber emulator
 if [ -z "${DTCYBER}" ] ; then
-   ../dtcyber $1
+   ../dtcyber $*
 else
-   $DTCYBER/dtcyber $1
+   $DTCYBER/dtcyber $*
 fi

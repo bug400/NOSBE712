@@ -1,6 +1,6 @@
 @echo off
 if defined DTCYBER (
-%DTCYBER%\dtcyber %1
+%DTCYBER%\dtcyber %*
 )else (
-..\dtcyber %1
+..\dtcyber %*
 )
