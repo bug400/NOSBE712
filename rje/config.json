@@ -1,0 +1,12 @@
+{
+  "debug": false,
+  "host":"localhost",
+  "host":"%../cyber.ini|cyber|ipAddress|192.168.176.121",
+  "port":2553,
+  "bsc":{
+    "debug":false
+  },
+  "hasp":{
+    "debug":false
+  }
+}

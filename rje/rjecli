@@ -1,0 +1,7 @@
+#!/bin/bash
+# This scripts launches the rje command line utility
+if [ -z "${DTCYBER}" ] ; then
+   ../../rje-station/rjecli.js 
+else
+   $DTCYBER/rje-station/rjecli.js 
+fi
